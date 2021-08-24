@@ -17,6 +17,13 @@ To build and run the sample application, get an App ID:
 1. Next go into your Hierarchy window and select **Managers**, in the Inspector add your **App ID** to to the **AppID** Input field in MessengerManager component.
 1. Optional: to change token generator server address please change the base url and sub URLs, where needed. 
 
+**How To Use The Messenger**
+
+1. Run The application and login with any name you desire.
+1. Ask another user for their username or open another instance. Click on the Add Friend button and type the name of the friend and Press Add friend.
+1. A New Conversation will be created in your inbox.
+1. Now you can Chat, Audio/Video Call with each other.
+
 
 **Test in Editor**
 
