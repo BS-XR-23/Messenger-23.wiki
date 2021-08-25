@@ -1,4 +1,4 @@
-Quick Starter Guide
+Setup
 =================
 *Agora*
 1. Create a developer account at [agora.io](https://dashboard.agora.io/signin/). Once you finish the signup process, you will be redirected to the Dashboard.
